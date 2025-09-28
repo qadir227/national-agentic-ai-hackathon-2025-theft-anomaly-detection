@@ -1,0 +1,50 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+*.manifest
+*.spec
+
+# --- Virtual environment ---
+.adk-venv/
+venv/
+env/
+.venv/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Logs & checkpoints ---
+*.log
+logs/
+checkpoints/
+*.ckpt
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- ADK specific ---
+.env
+.env.local
+*.sqlite3
+
+# --- Model weights / datasets ---
+*.pt
+*.pth
+*.onnx
+
+# --- Build / Dist ---
+build/
+dist/
+*.egg-info/
